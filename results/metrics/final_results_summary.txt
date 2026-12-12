@@ -1,0 +1,12 @@
+APPLE LEAF DISEASE CLASSIFICATION
+==================================================
+
+Best Model: Fine-Tuned MobileNetV2
+
+Test Accuracy   : 93.46%
+Test Loss       : 0.2195
+Macro Precision : 93.29%
+Macro Recall    : 93.25%
+Macro F1        : 93.27%
+Correct         : 243/260
+Incorrect       : 17/260
